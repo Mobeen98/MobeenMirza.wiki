@@ -1,2 +1,2 @@
 Welcome to the MobeenMirza wiki!
-Good Afternoon.
+Good Aft trigger
